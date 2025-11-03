@@ -1,0 +1,42 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ddd;
+    border-bottom:1px #3c3c3c solid;
+    padding: 20px 10%;
+}
+.nav-bar img{
+    width: max(6vw,70px);
+}
+.navbar ul{
+    gap: 30px;
+    list-style: none;
+    display: flex;
+}
+.navbar li{
+    cursor: pointer;
+    font-size: 17px;
+}
+.nav-btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-btn select{
+    background: transparent;
+    padding: 10px 18px;
+    border: 2px solid white;
+    border-radius: 7px;
+    color: white;
+}
+.nav-btn select option{
+    color: black;
+    
+}
+.nav-btn button{
+    padding: 7px 16px;
+    border-radius: 20px;
+    
+    border: none;
+}

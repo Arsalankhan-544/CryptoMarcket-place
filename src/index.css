@@ -1,0 +1,13 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.app{
+  color: white;
+  min-height: 100Vh;
+  background: linear-gradient(#0b004e,#1d152f,#002834);
+}
+a{
+  color: inherit;
+  text-decoration: none;
+}

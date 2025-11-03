@@ -1,0 +1,68 @@
+.home{
+    padding-bottom: 100%;
+    padding: 0px 10px;
+}
+.hero{
+    max-width: 600px;
+    margin:80px auto;
+    text-align: center;
+    line-height: 40px;
+}
+form{
+     max-width: 600px;
+    margin:20px auto;
+    background: white;
+    display: flex;
+    padding: 13px ;
+    border-radius: 4px;
+    justify-content: space-between;
+}
+.crypto-search form input{
+    font-size: 17px;
+    outline: none;
+    flex: 1;
+    width: 100px;
+    margin-left: 10px;
+    border: none;
+}
+.crypto-search form button{
+    color: white;
+    border: none;
+    background-color: blue;
+    padding: 13px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+}
+.crypto-table{
+    background: linear-gradient(rgba(84,3,255,0.15));
+    max-width: 800px;
+    border-radius: 15px;
+    margin: auto;
+}
+.table-layout{
+    display: grid;
+    align-items: center;
+    padding: 15px 20px;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1.5fr;
+}
+.market-plac{
+    text-align: right;
+    
+}
+.table-layout div img{
+    width: 35px;
+}
+.table-layout div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.table-layout p.green{
+    color: green;
+    text-align: center;
+}
+.table-layout p.red{
+    color: red;
+    text-align: center;
+}
